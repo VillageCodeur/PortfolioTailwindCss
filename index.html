@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio - Moussa Ndoye</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="bg-mr text-white font-inter min-h-screen">
+
+    <main class="min-h-screen border border-zinc-800">
+
+        <header class="fixed top-0 left-0 z-50 w-full px-6 md:px-10 lg:px-14 py-5">
+
+            <nav class="flex items-center justify-between">
+
+                <a href="#accueil"
+                    class="font-oswald text-sm font-semibold tracking-wide uppercase">
+                    MOUSSA NDOYE
+                </a>
+
+                <ul class="hidden md:flex items-center gap-8 text-xs text-gray-400">
+
+                    <li>
+                        <a href="#project"
+                            class="hover:text-jaune transition duration-300">
+                            Projets
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#apropos"
+                            class="hover:text-jaune transition duration-300">
+                            À propos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact"
+                            class="hover:text-jaune transition duration-300">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- MENU MOBILE -->
+                <button class="md:hidden text-white text-xl"
+                    aria-label="Ouvrir le menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </nav>
+
+        </header>
+
+
+        <section id="accueil" class="max-w-6xl mx-auto px-6 md:px-10 lg:px-14
+                flex flex-col md:flex-row items-center justify-between
+                gap-12 md:gap-10 min-h-[600px] py-10 md:py-12">
+
+            <div class="w-full md:w-1/2 flex flex-col items-start">
+
+                <h1 class="font-oswald uppercase font-semibold
+                    text-4xl sm:text-5xl md:text-5xl lg:text-6xl
+                    leading-[1.05] tracking-tight">
+                    HI, I AM
+                    <br>
+                    MOUSSA NDOYE.
+                </h1>
+
+                <p class="text-gray-400 text-xs sm:text-sm
+                    leading-relaxed mt-4 max-w-md">
+                    Un développeur front-end basé à Dakar,
+                    passionné par la création de sites web
+                    accessibles et conviviaux.
+                </p>
+
+                <div class="flex items-center gap-3 mt-7">
+
+                    
+                    <a href="#contact"
+                        class="bg-jaune text-black
+                        rounded-full px-5 py-3
+                        text-[10px] font-semibold uppercase
+                        flex items-center justify-between gap-5
+                        hover:bg-white transition duration-300">
+                        <span>CONTACTEZ-MOI</span>
+                        <span class="w-2 h-2 bg-black rounded-full"></span>
+                    </a>
+
+                    <a href="" target="_blank" aria-label="LinkedIn"
+                        class="w-9 h-9 rounded-full bg-zinc-900
+                        flex items-center justify-center
+                        text-jaune hover:bg-limecustom
+                        hover:text-black transition duration-300">
+
+                        <i class="fa-brands fa-linkedin-in text-sm"></i>
+
+                    </a>
+
+                    <a href=""
+                        target="_blank"
+                        aria-label="GitHub"
+                        class="w-9 h-9 rounded-full bg-zinc-900
+                        flex items-center justify-center
+                        text-jaune hover:bg-limecustom
+                        hover:text-black transition duration-300">
+
+                        <i class="fa-brands fa-github text-sm"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+
+                <div class="w-full max-w-[420px] h-[350px]
+                    sm:h-[400px] md:h-[430px]
+                    rounded-xl overflow-hidden bg-zinc-300">
+
+                    <img src="images/portait.png"
+                        alt="Portrait de Moussa Ndoye"
+                        class="w-full h-full object-cover object-center">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="project"
+            class="bg-mr text-white w-full flex flex-col gap-16
+                px-5 py-12 md:py-16">           
+
+            <div class="flex flex-col lg:flex-row items-center gap-12 w-full max-w-[1224px]">
+                <div class="w-full lg:w-[600px] lg:h-[600px] shrink-0 bg-mr rounded-xl
+                    flex items-center justify-center p-5">
+                    <img src="images/image1.png"
+                        alt="Aperçu du projet"
+                        class="w-full max-w-[480px] aspect-[4/3]
+                        object-cover rounded-lg  object-cover object-top">
+                </div>
+
+                <div class="w-full lg:w-[576px] flex flex-col items-start gap-12">
+
+                    <div class="w-full">
+                        <h2 class="text-white text-2xl font-medium leading-tight mb-4">
+                            Page de destination promotionnelle pour notre émission préférée
+                        </h2>
+
+                        <p class="text-gray-400 text-sm
+                            leading-relaxed">
+                            J’ai collaboré avec un designer pour donner vie à une page web
+                             promotionnelle dédiée à notre série préférée, Adventure Time.  
+                             J’ai livré un design entièrement responsive avec des contenus 
+                             dynamiques, intégrant de manière fluide une fonctionnalité 
+                             d’abonnement à la newsletter afin de tenir les fans informés 
+                             des dernières aventures.
+                        </p>
+
+                    </div>
+
+
+                    <div class="w-full">
+
+                        <h3 class="text-white text-xs
+                            font-semibold uppercase mb-5">
+                            Informations sur le projet
+                        </h3>
+
+                        <div class="flex items-center justify-between
+                            border-t border-zinc-800 py-4">
+                            <span class="text-gray-400 text-sm">
+                                Année
+                            </span>
+                            <span class="text-gray-400 text-sm">
+                                2026
+                            </span>
+
+                        </div>
+
+                        <div class="flex items-center justify-between
+                            border-t border-b border-zinc-800 py-4">
+                            <span class="text-gray-400 text-sm">
+                                Rôle
+                            </span>
+                            <span class="text-gray-400 text-sm">
+                                Développeur Front-end
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-center gap-6">
+                        <a href="#"class="flex items-center gap-2 text-lime-300 text-sm font-semibold
+                            border-b border-lime-300 pb-1 hover:text-white hover:border-white
+                            transition">DEMO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                        <a href="#"
+                            class="flex items-center gap-2
+                            text-lime-300 text-sm font-semibold
+                            border-b border-lime-300 pb-1
+                            hover:text-white hover:border-white
+                            transition">GITHUB
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="flex flex-col lg:flex-row items-center gap-12 w-full max-w-[1224px]">
+                <div class="w-full lg:w-[600px] lg:h-[600px]
+                    shrink-0 bg-[#191919] rounded-xl
+                    flex items-center justify-center p-5">
+                    <img src="images/image2.png"
+                        alt="Aperçu du projet"
+                        class="w-full max-w-[480px] aspect-[4/3]
+                        object-cover rounded-lg">
+                </div>
+
+                <div class="w-full lg:w-[576px]
+                    flex flex-col items-start gap-12">
+
+                    <div class="w-full">
+
+                        <h2 class="text-white text-2xl
+                            font-medium leading-tight mb-4">
+                            blog pour l’actualité mondiale
+                        </h2>
+
+                        <p class="text-gray-400 text-sm
+                            leading-relaxed">
+                            J’ai maîtrisé les complexités de CSS Grid pour créer une page 
+                            d’accueil innovante pour un site d’actualités, en prenant des 
+                            décisions de design complexes afin d’assurer une expérience 
+                            utilisateur fluide. Ce projet m’a permis de renforcer mes 
+                            compétences en développement front-end.
+                        </p>
+
+                    </div>
+
+
+                    <div class="w-full">
+
+                        <h3 class="text-white text-xs
+                            font-semibold uppercase mb-5">
+
+                            Informations sur le projet
+
+                        </h3>
+
+                        <div class="flex items-center justify-between
+                            border-t border-zinc-800 py-4">
+
+                            <span class="text-gray-400 text-sm">
+                                Année
+                            </span>
+
+                            <span class="text-gray-400 text-sm">
+                                2025
+                            </span>
+
+                        </div>
+
+                        <div class="flex items-center justify-between
+                            border-t border-b border-zinc-800 py-4">
+
+                            <span class="text-gray-400 text-sm">
+                                Rôle
+                            </span>
+
+                            <span class="text-gray-400 text-sm">
+                                web news
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-center gap-6">
+                        <a href="#"class="flex items-center gap-2
+                            text-lime-300 text-sm font-semibold
+                            border-b border-lime-300 pb-1
+                            hover:text-white hover:border-white
+                            transition">DEMO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center gap-12 w-full max-w-[1224px]">
+                <div class="w-full lg:w-[600px] lg:h-[600px]
+                    shrink-0 bg-[#191919] rounded-xl
+                    flex items-center justify-center p-5">
+                    <img src="images/image3.png"
+                        alt="Aperçu du projet"
+                        class="w-full max-w-[480px] aspect-[4/3]
+                        object-cover rounded-lg">
+                </div>
+
+                <div class="w-full lg:w-[576px]
+                    flex flex-col items-start gap-12">
+
+                    <div class="w-full">
+
+                        <h2 class="text-white text-2xl
+                            font-medium leading-tight mb-4">
+                            Page produit pour site e-commerce
+                        </h2>
+
+                        <p class="text-gray-400 text-sm
+                            leading-relaxed">
+                            J’ai conçu avec succès une page produit attrayante, intégrant 
+                            une galerie dynamique en lightbox et un panier fonctionnel 
+                            fluide, démontrant ma maîtrise du développement en JavaScript.
+                        </p>
+
+                    </div>
+
+
+                    <div class="w-full">
+
+                        <h3 class="text-white text-xs
+                            font-semibold uppercase mb-5">
+
+                            Informations sur le projet
+
+                        </h3>
+
+                        <div class="flex items-center justify-between
+                            border-t border-zinc-800 py-4">
+
+                            <span class="text-gray-400 text-sm">
+                                Année
+                            </span>
+
+                            <span class="text-gray-400 text-sm">
+                                2024
+                            </span>
+
+                        </div>
+
+                        <div class="flex items-center justify-between
+                            border-t border-b border-zinc-800 py-4">
+
+                            <span class="text-gray-400 text-sm">
+                                Rôle
+                            </span>
+
+                            <span class="text-gray-400 text-sm">
+                                Développeur Front-end
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-center gap-6">
+                        <a href="#"class="flex items-center gap-2
+                            text-lime-300 text-sm font-semibold
+                            border-b border-lime-300 pb-1
+                            hover:text-white hover:border-white
+                            transition">DEMO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                        <a href="#"
+                            class="flex items-center gap-2
+                            text-lime-300 text-sm font-semibold
+                            border-b border-lime-300 pb-1
+                            hover:text-white hover:border-white
+                            transition">GITHUB
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="apropos" class="bg-mr text-white
+                    flex items-center justify-center
+                    px-6 py-10 md:py-12
+                    border-t border-zinc-800">
+            <div class="max-w-[1224px] w-full
+                grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                <div>
+                    <h2 class="font-['Oswald'] font-semibold
+                        text-4xl md:text-5xl uppercase">
+                        À PROPOS DE MOI
+                    </h2>
+                </div>
+                <div class="flex flex-col items-start">
+                    <h3 class="font-['Manrope'] text-xl
+                        leading-relaxed mb-3">
+                        Je suis développeur front-end basé à DAKAR,
+                        avec une formation en génie informatique.
+                    </h3>
+
+                    <p class="text-gray-400 text-xs leading-relaxed mb-3">
+                        Je suis développeur front-end basé à Dakar, à la recherche d’opportunités
+                         stimulantes. Avec une formation en génie informatique, je mets un point 
+                         d’honneur à privilégier l’accessibilité lors du développement. Passionné 
+                         et curieux, j’aime résoudre des problèmes complexes.
+                    </p>
+
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Actuellement, j’explore React.js, Laravel et m’initie également au 
+                        design. En dehors du codage, j’apprécie jouer au football, la photographie 
+                        et jouer à la carte. Je continue d’apprendre pour améliorer constamment mes compétences.
+                    </p>
+
+                    <div class="flex flex-col items-start gap-1
+                        w-[194px] h-7 mt-8">
+                        <a href="#contact"
+                            class="w-[205px] h-6 font-['Manrope']
+                            font-bold text-base leading-6 uppercase
+                            text-jaune
+                            border-b-2 border-jaune
+                            hover:text-white hover:border-white
+                            transition duration-300">
+                            EN SAVOIR PLUS SUR MOI
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="contact"
+                class="bg-mr text-white
+                flex items-center justify-center
+                px-6 md:px-10 py-10 md:py-12 border-t border-zinc-800">
+
+            <div class="max-w-[1224px] w-full
+                grid grid-cols-1 md:grid-cols-2
+                gap-12 md:gap-16 min-h-[500px]">
+
+                <div class="flex flex-col justify-between">
+                    <div>
+                        <h2 class="font-['Oswald'] font-semibold
+                            text-4xl md:text-5xl uppercase
+                            leading-tight mb-5">
+                            ENTRONS EN CONTACT
+                        </h2>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Dites bonjour à
+                            <a href="mailto:moussandoye@gmail.com"
+                                class="text-white underline
+                                hover:text-jaune transition">
+                                moussandoye@gmail.com
+                            </a>
+                        </p>
+                        <p class="text-gray-400 text-sm mt-1">
+                            Pour en savoir plus, voici mon ...
+                            <a href="#"
+                                class="text-white underline
+                                hover:text-jaune transition">
+                                CV
+                            </a>
+                        </p>
+
+                        <div class="flex items-center gap-5 mt-8">
+
+                            <a href=""
+                                target="_blank"
+                                aria-label="LinkedIn"
+                                class="text-jaune text-xl
+                                hover:text-white transition">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href=""
+                                target="_blank"
+                                aria-label="GitHub"
+                                class="text-jaune text-xl
+                                hover:text-white transition">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href=""
+                                target="_blank"
+                                aria-label="X"
+                                class="text-jaune text-xl
+                                hover:text-white transition">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                            <a href=""
+                                target="_blank"
+                                aria-label="Instagram"
+                                class="text-jaune text-xl
+                                hover:text-white transition">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-400 text-xs mt-12 md:mt-0">
+                        © 2023 Moussa Ndoye
+                    </p>
+                </div>
+
+                <div>
+                    <form action="#" method=""
+                        class="flex flex-col gap-5">
+                        <div class="flex flex-col gap-2">
+                            <label for="nom" class="text-gray-400 text-xs">
+                                Nom Complet
+                            </label>
+                            <input type="text" id="nom" name="nom" placeholder="John Doe"
+                                required class="w-full h-[46px] bg-[#1C1C1C] text-white
+                                text-sm px-4 rounded-sm outline-none border border-transparent
+                                focus:border-[#D3E97A] transition">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="email"
+                                class="text-gray-400 text-xs">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                id="email"
+                                name="email"
+                                required
+                                class="w-full h-[46px]
+                                bg-[#1C1C1C] text-white
+                                text-sm px-4 rounded-sm
+                                outline-none border border-transparent
+                                focus:border-[#D3E97A]
+                                transition">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="sujet"
+                                class="text-gray-400 text-xs">
+                                Sujet
+                            </label>
+
+                            <input type="text" id="sujet" name="sujet" required
+                                class="w-full h-[46px]
+                                bg-[#1C1C1C] text-white
+                                text-sm px-4 rounded-sm
+                                outline-none border border-transparent
+                                focus:border-jaune
+                                transition">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+
+                            <label for="message"
+                                class="text-gray-400 text-xs">
+                                Message
+                            </label>
+
+                            <textarea id="message"
+                                name="message"
+                                rows="5"
+                                required
+                                class="w-full h-[140px]
+                                bg-[#1C1C1C] text-white
+                                text-sm p-4 rounded-sm
+                                outline-none resize-none
+                                border border-transparent
+                                focus:border-jaune
+                                transition"></textarea>
+
+                        </div>
+
+                        <button type="submit"
+                            class="bg-jaune text-black
+                            w-[135px] h-[48px]
+                            rounded-full text-xs font-bold
+                            uppercase
+                            hover:bg-white
+                            transition duration-300">
+                            ENVOYER
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
